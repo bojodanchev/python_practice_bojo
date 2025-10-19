@@ -1,0 +1,11 @@
+movie_id,title,year,genres,rating
+1,The Matrix,1999,"Action|Sci-Fi",8.7
+2,Interstellar,2014,"Adventure|Drama|Sci-Fi",8.6
+3,Inception,2010,"Action|Adventure|Sci-Fi",8.8
+4,Parasite,2019,"Drama|Thriller",8.6
+5,Coco,2017,"Animation|Family|Fantasy",8.4
+6,Whiplash,2014,"Drama|Music",8.5
+7,The Dark Knight,2008,"Action|Crime|Drama",9.0
+8,Amélie,2001,"Comedy|Romance",8.3
+9,Arrival,2016,"Drama|Mystery|Sci-Fi",7.9
+10,Spirited Away,2001,"Animation|Adventure|Family",8.6

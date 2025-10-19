@@ -1,0 +1,54 @@
+{
+  "users": [
+    {
+      "id": 101,
+      "name": "Alice",
+      "age": 22,
+      "country": "BG",
+      "favorite_genres": [
+        "Drama",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": 102,
+      "name": "Boris",
+      "age": 28,
+      "country": "BG",
+      "favorite_genres": [
+        "Action",
+        "Crime"
+      ]
+    },
+    {
+      "id": 103,
+      "name": "Chloe",
+      "age": 19,
+      "country": "DE",
+      "favorite_genres": [
+        "Animation",
+        "Family"
+      ]
+    },
+    {
+      "id": 104,
+      "name": "Diego",
+      "age": 31,
+      "country": "ES",
+      "favorite_genres": [
+        "Thriller",
+        "Mystery"
+      ]
+    },
+    {
+      "id": 105,
+      "name": "Eva",
+      "age": 25,
+      "country": "BG",
+      "favorite_genres": [
+        "Romance",
+        "Comedy"
+      ]
+    }
+  ]
+}
